@@ -16,7 +16,7 @@ El juego se caracteriza por su espacio de mapa, mecánicas de movimiento y dispa
 | Control | Acción |
 |---|---|
 | W A S D | Moverse |
-| Shift | (completar) |
+| Shift | Correr |
 | Click izquierdo | Disparar |
 | E | Agarrar |
 | G | Soltar |

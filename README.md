@@ -4,8 +4,8 @@ Shooter 2D top-down hecho en Unity, con oleadas de enemigos y niveles.
 
 ## Jugalo
 
-- [Build Web](https://lucianochimale8.itch.io/redcup-pc)
-- [Build PC](https://lucianochimale8.itch.io/redcup)
+- [Build PC](https://lucianochimale8.itch.io/redcup-pc)
+- [Build Web](https://lucianochimale8.itch.io/redcup)
 
 ## Sobre el juego
 
